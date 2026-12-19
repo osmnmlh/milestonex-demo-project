@@ -1,5 +1,11 @@
 # MilestoneX · Public demo evidence
 
-Five independent, locally tested hackathon demo concepts. Team names are themes only, not claims of affiliation. Each milestone is a separate source and test commit. Testnet only; no deployed contracts or investment claims in this repository.
+Five independent hackathon demo concepts. Team names are themes only; these are not the actual teams' projects or endorsements. Locally tested JavaScript prototypes, no deployed contracts, real investment or benchmark claims.
 
-Run `npm test` with Node.js 22+.
+- **CodeProof** · Better Code Claude (demo theme): Geliştiriciler için teslim kanıtı ve cüzdan işlem doğrulama aracı.
+- **CoSig Vault** · Co-Signers (demo theme): Küçük ekipler için birden fazla yetkilinin bağımsız şekilde onayladığı kasa teklif planlayıcısı.
+- **DealHunt Pool** · DealHunt Collective (demo theme): Toplulukların kitlesel olarak küçük bir satın alma hedefini test MON ile finanse ettiği grup alım prototipi.
+- **Gradus Passport** · Gradus Primus (demo theme): Öğrenci atölye başarılarını doğrulanabilir dijital kanıtla belgeleyen eğitim prototipi.
+- **TriLane** · Tri-Nad (demo theme): Birden fazla bağımsız işlem hattını planlayan ve test MON gaz bütçesi hesaplayan geliştirici aracı.
+
+Run `npm test` (Node.js 22+). See `catalog.json` for 15 milestones, exact testnet wei targets, criteria and immutable commit URLs. Operator-friendly criteria JSON is in `criteria/`.

@@ -1,0 +1,11 @@
+{
+  "name": "milestonex-public-demo-evidence",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"projects/**/*.test.mjs\""
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
